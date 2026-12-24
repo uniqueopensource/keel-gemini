@@ -1,0 +1,4 @@
+# Provenance
+The three compiled server files under server/ were copied byte-for-byte from the previously qualified Keel MCP 0.1.0 npm candidate, SHA256 e2a88517af90391b82519c5bdd1f44e385c991a484d3725c298314fb8b190875. The corresponding TypeScript source is under source/. The integration launcher passes only a user-configured absolute project root; no shell commands or default discovery.
+Native Gemini CLI 0.74.1 installed and enabled the extension from a local folder and reported MCP server Connected after the synthetic root was configured. No model requests were made. Direct launch protocol tests checked both tools, rejected arbitrary root arguments, rejected missing, relative and nonexistent selections, and verified synthetic metadata unchanged. Linux x64 Node 24.24.0 only for this integration.
+Public repo and gallery indexing not yet performed.

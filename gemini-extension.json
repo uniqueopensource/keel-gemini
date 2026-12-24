@@ -1,0 +1,22 @@
+{
+  "name": "keel-local",
+  "version": "0.1.0",
+  "description": "Read bounded, local Keel project metadata; no edits, shell execution, or network tools.",
+  "mcpServers": {
+    "keel": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/server/launch.mjs"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "settings": [
+    {
+      "name": "Trusted project path",
+      "description": "Absolute canonical path to one local project already initialized by Keel. Keep the metadata private unless you intend to share summaries with your model.",
+      "envVar": "KEEL_PROJECT_ROOT",
+      "sensitive": false
+    }
+  ]
+}
